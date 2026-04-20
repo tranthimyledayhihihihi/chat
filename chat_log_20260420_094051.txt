@@ -1,0 +1,25 @@
+===== SERVER STARTED: Mon Apr 20 09:40:51 GMT+07:00 2026 =====
+[10:10:52] JOIN: Client (192.168.2.46)
+[10:10:56] MSG [Client]: srgr
+[10:11:09] MSG [Client]: df
+[10:11:45] LEAVE: Client
+[10:11:58] MSG [Client]: ẻg
+[10:12:07] LEAVE: Client
+[10:12:14] JOIN: Client (192.168.2.45)
+[10:12:19] MSG [Client]: hi
+[10:12:22] JOIN: Client (192.168.2.46)
+[10:12:25] SERVER: hìe
+[10:12:27] MSG [Client]: zsdf
+[10:12:33] MSG [Client]: hei
+[10:12:34] LEAVE: Client
+[10:13:01] JOIN: Client (192.168.2.46)
+[10:13:04] MSG [Client]: hii
+[10:13:06] SERVER: hi
+[10:13:13] MSG [Client]: jiooj
+[10:13:20] MSG [Client]: hii
+[10:13:21] MSG [Client]: sxs
+[10:13:35] KICK: Client
+[10:13:51] LEAVE: Client
+[10:14:00] JOIN: Client (192.168.2.46)
+[10:14:05] KICK: Client
+[10:14:09] MSG [Client]: fg

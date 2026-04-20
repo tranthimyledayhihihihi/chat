@@ -1,0 +1,9 @@
+===== SERVER STARTED: Mon Apr 13 10:43:53 GMT+07:00 2026 =====
+[10:44:19] JOIN: Client (192.168.2.58)
+[10:44:26] MSG [Client]: HI
+[10:44:33] SERVER: HELO
+[10:45:24] LEAVE: Client
+[10:45:49] JOIN: Client (192.168.2.58)
+[10:46:15] MSG [Client]: HY
+[10:46:34] MSG [Client]: 🤝
+[10:46:48] PM: Client -> thu:hi
